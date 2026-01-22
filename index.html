@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Speed Test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-box">
+        <h1>Typing Speed Test</h1>
+
+        <div class="stats">
+            <span>Time: <b id="timer">20</b>s</span>
+            <span>Score: <b id="points">0</b></span>
+        </div>
+
+        <div class="word-area">
+            <p>Type this word:</p>
+            <h2 id="currentWord">start</h2>
+        </div>
+
+        <input type="text" id="userInput" placeholder="Start typing here..." autocomplete="off">
+
+        <div class="controls">
+            <label>Difficulty:</label>
+            <select id="level">
+                <option value="easy">Easy</option>
+                <option value="medium">Medium</option>
+                <option value="hard">Hard</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="result" id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
